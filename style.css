@@ -6,3 +6,11 @@ body {
   padding: 0 16px;                /* spazio ai lati, utile sul telefono */
   line-height: 1.5;               /* spazio tra le righe */
 }
+
+#ciao-button {
+  background-color: red; /* colore rosso del pulsante */
+  color: white;          /* testo leggibile sul pulsante rosso */
+  border: none;          /* toglie il bordo del pulsante */
+  padding: 8px 16px;     /* rende il pulsante più grande */
+  cursor: pointer;       /* mostra la mano al passaggio del mouse */
+}
